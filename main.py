@@ -1,5 +1,6 @@
 """64-Maze Blitz solver: hybrid bitboard bidirectional BFS + cell BFS.
 
+Entry for the make.fun 64-Maze Blitz bounty (fastest Python solver).
 Reads one batch file from /input/<id>.in, writes answers to
 /output/<id>.out (falls back to stdin/stdout when /input is absent).
 
